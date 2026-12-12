@@ -8,34 +8,25 @@ namespace OOP_Session01
         static void Main(string[] args)
         {
             #region Question1
-            //the oreginal value does not change and will modefie in the copy(value type -> store in stack)
-            //the oreginal value will change when modified(reference type -> store in heap)
+            //a)
+            // class is reference type and stored in heap memory &support inheritance
+            // struct is value type and stored in stack memory & does not support inheritance
+            //b)
+            // because they support inheritance, polymorphism, and encapsulation, which are essential features for building complex and maintainable software.
             #endregion
 
             #region Question2
-            //Public fields: All fields are public, so any part of the program can access and modify them directly.
-            //No data validation: We can assign invalid values, such as a negative weight or delivery fee.
-            //No control over data: The struct cannot control how its data is accessed or modified.
-            //---------------------------------------
-            //Private fields: Hide the internal data and prevent direct access from outside the struct.
-            //Public properties: Provide controlled access to the private fields using get and set.
-            //Validation: Properties allow us to check values before assigning them.
+            //a)
+            //Shipment
+            //b)
+            //ExpressShipment
+            //c)
+            //TrackingCode
+            //d) Why is inheritance better than duplicating the same code in multiple classes?
+            // Inheritance allows for code reuse and promotes a hierarchical relationship between classes and clean code .
             #endregion
 
-            #region Part2#1
-
-            //DeliveryAddress deliveryAddress = new DeliveryAddress("New York", "5th Avenue", 123);
-            //deliveryAddress.GetFullAddress();//city: New York, street: 5th Avenue, building number: 123
-
-            //DeliveryAddress deliveryAddress1 = deliveryAddress;
-            //deliveryAddress1.City = "Los Angeles";
-            //deliveryAddress1.BuildingNumber = 456;
-            //deliveryAddress1.Street="Sunset Boulevard";
-            //deliveryAddress1.GetFullAddress();//city: Los Angeles, street: Sunset Boulevard, building number: 456
-            #endregion
-            #region Part2#2
-               
-            #endregion
+           
 
         }
     }

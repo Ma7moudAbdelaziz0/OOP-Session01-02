@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OOP_Session01
 {
-    internal struct Shipment
+    internal class Shipment
     {
         private string trackingCode;
         private string description;
@@ -62,7 +62,7 @@ namespace OOP_Session01
                 else throw new ArgumentException("Delivery fee cannot be negative.");
             }
         }
-        public decimal EstimatedCost
+        public virtual decimal EstimatedCost
         {
             get { return (weight * 5m) + deliveryFee; }
         }
