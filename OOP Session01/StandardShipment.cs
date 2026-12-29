@@ -14,6 +14,14 @@ namespace OOP_Session01
         {
 
         }
+        public override decimal EstimatedCost
+        {
+            get { return (Weight * 5m) + DeliveryFee; }
+        }
+        public override void printShipment()
+        {
+            base.printShipment();
+        }
 
     }
 }

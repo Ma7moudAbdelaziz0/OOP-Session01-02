@@ -43,5 +43,13 @@ namespace OOP_Session01
             DestinationCountry = destinationCountry;
             CustomsFee = customsFee;
         }
+        public override void printShipment()
+        {
+            Console.WriteLine($"Tracking Code: {TrackingCode}\nDescription: {Description}\nWeight: {Weight}\nDelivery Fee: {DeliveryFee}\nEstimated Cost: {EstimatedCost}\nDestination: {Destination.GetFullAddress}\nDestination Country: {DestinationCountry}\nCustoms Fee: {CustomsFee}");
+        }
+        public virtual void GenerateCustomsReport()
+        {
+            Console.WriteLine($"Customs Report for Shipment {TrackingCode}:\nDestination Country: {DestinationCountry}\nCustoms Fee: {CustomsFee}");
+        }
     }
 }

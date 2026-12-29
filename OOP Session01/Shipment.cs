@@ -94,7 +94,7 @@ namespace OOP_Session01
                 DeliveryFee = newFee;
             }
         }
-        public void printShipment()
+        public virtual void printShipment()
         {
             {
                 Console.WriteLine($"Tracking Code: {TrackingCode}\nDescription: {Description}\nWeight: {Weight}\nDelivery Fee: {DeliveryFee}\nEstimated Cost: {EstimatedCost}\nDestination: {Destination.GetFullAddress}");
