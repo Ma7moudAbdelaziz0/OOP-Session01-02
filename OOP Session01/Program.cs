@@ -8,25 +8,27 @@ namespace OOP_Session01
         static void Main(string[] args)
         {
             #region Question1
-            //a)
-            // class is reference type and stored in heap memory &support inheritance
-            // struct is value type and stored in stack memory & does not support inheritance
-            //b)
-            // because they support inheritance, polymorphism, and encapsulation, which are essential features for building complex and maintainable software.
+            //a) What is the difference between Method Overloading and Method Overriding?
+            // Method Overloading multiple methods with the same name but different parameters (different type, number, or order of parameters). .
+            // Method Overriding  provide a specific implementation of a method that is already defined in its superclass.
+
+            //b) What is the difference between Static Binding and Dynamic Binding?
+            // Static Binding  occurs at compile time. The method to be invoked is determined based on the reference type of the object.
+            // Dynamic Binding occurs at runtime. The method to be invoked is determined based on the actual object type, not the reference type.
             #endregion
 
             #region Question2
-            //a)
-            //Shipment
-            //b)
-            //ExpressShipment
-            //c)
-            //TrackingCode
-            //d) Why is inheritance better than duplicating the same code in multiple classes?
-            // Inheritance allows for code reuse and promotes a hierarchical relationship between classes and clean code .
+            //a) What is the purpose of the sealed keyword when applied to a class?
+            //  prevent a class from being inherited.
+
+            //b) What is the difference between a sealed class and a sealed method?
+            // A sealed class cannot be inherited, while a sealed method cannot be overridden in derived classes.
+
+            //c) Can a sealed method be overridden? Why?
+            // No, a sealed method cannot be overridden because it is explicitly marked as sealed
             #endregion
 
-           
+
 
         }
     }
